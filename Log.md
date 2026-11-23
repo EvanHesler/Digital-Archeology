@@ -85,7 +85,7 @@ The brutish museums = about britain in 19th century. THe benin bronzes were capt
 
 Systemic archeology = Flinders Petrie was a better-paying archaeologist than his assistants providing assistance in some cases.
 
-Frameworks = First is culture and history in which you assemble the material culture. Next is processural which looks into overarching laws of human begavior, 
+Frameworks = First is culture and history in which you assemble the material culture. Next is processural which looks into overarching laws of human begavior,       
 Then there is post-processural = its about computing and laws, systems. However objectivity is impossible is the exaggerated idea. 
 Theory is a multivalued concept = 
 
