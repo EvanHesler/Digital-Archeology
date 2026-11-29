@@ -57,3 +57,6 @@ instead I am opting to abandon the mapping method previously deployed and dierct
 this is the current link
 https://fieldmaps.arcgis.app/?itemID=74f7ca36b04f43d89716e76413dcd812&referenceContext=open&portalURL=https%3A%2F%2Fcarleton-u.maps.arcgis.com
 Currently : sections made, data needs to be added, Add high leaf zones to all areas, add clear tables as points, add rock entries at points, add trash nodes with descriptions of what it is, Also possible outline the paths as a layer
+
+It seems the description section I found and mentioned in the consolidation is now gone
+Points are added but looking at them shows obvious correlation, this draws into question the use of T testing or chi square.
