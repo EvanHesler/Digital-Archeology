@@ -217,3 +217,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+____________________________
+Alternate Idea
+Putting a room randomization apthway through Knossos where each direction is randomized to visit a random room unless you answer a certain riddle like define a labrys or you find Ariadne's thread.
