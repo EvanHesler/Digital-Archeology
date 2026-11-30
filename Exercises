@@ -118,4 +118,102 @@ so that I could select the files to upload allowing me to continue after also re
 It seems it's supposed to be here:/usr/local/lib/python3.13/dist-packages, but there are no files directly called llm-clip and instead folders like lllm-clip-0.1.dist-info. But in the entry_points.txt it has the line clip = llm_clip, so perhaps the true file is actually called clip though that would cont match the METADATA file. Unofrtunately In the end I could not find the file
 
 
+Date: 2026-11-30
+Topic: games
+SCENES = {
+    "entryway": {
+        "text": "You walk into the entrance of the Billings Bridge Estate.",
+        "choices": [
+            [1, "Go into the graveyard", "graveyard"],
+            [2, "Go right to a picnic table with a scanner and tombstone on it", "scanning_area"],
+        ],
+    },
+    "graveyard": {
+        "text": "A series of 7 tombs stand in a line.",
+        "choices": [
+            [1, "Go back to the entryway", "entryway"],
+            [2, "Measure the distance between the graves", "prominent_graves"],
+        ],
+    },
+    "prominent_graves": {
+        "text": "A wooden bridge crosses the rushing river.",
+        "choices": [
+            [1, "Go back to the entryway", "entryway"],
+            [2, "Go to the scanning area", "scanning_area"],
+        ],
+    },
+    "scanning_area": {
+        "text": "A wooden bridge crosses the rushing river.",
+        "choices": [
+            [1, "Go back to the entryway", "entryway"],
+            [2, "Go north down an ominous clearing", "ominous"],
+        ],
+    },
+    "ominous": {
+        "text": "A wooden bridge crosses the rushing river.",
+        "choices": [
+            [1, "Go back to the scanning area", "scanning_area"],
+            [2, "Take an ornament", "ominous"],
+        ],
+    },
+}
 
+
+def action_effect(location, choice_num, actions_done):
+    if location == "entryway":
+        print("There is nothing to do here except leave, but you gotta do stuff first.")
+    elif (choice_num!=2):
+        print("there is no time for doing somthing that cant be done")
+    elif location == "graveyard":
+        if choice_num == 2:
+            print("You measure the distance between the 7 tombs.")
+            actions_done["measured_graves"] = True
+        else:
+            print("There is nothing to do here except leave, but you gotta do stuff first.")
+    elif location == "ominous":
+        if choice_num == 2:
+            print("You take an ornament from the twine rabbit. This is truly the most ominous things you could do")
+            actions_done["took_ornament"] = True
+        else:
+            print("There is a rabbit made out of twine. It is rather ominous, with plenty of ornaments hung upon it.")
+
+
+def main():
+    location = "entryway"
+    actions_done = {
+        "measured_graves": False,
+        "took_ornament": False,
+        "measured_many_graves": False,
+    }
+    print("You must visit each area to collect certain things to be able to leave.")
+
+    while True:
+        scene = SCENES[location]
+        print("\n" + scene["text"])
+        for num, label, _ in scene["choices"]:
+            print(f"{num}. {label}")
+
+        user_input = input("> ").strip()
+        if user_input.lower() in ("q", "quit"):
+            break
+
+        if(user_input == "done"):
+            print(actions_done)
+            continue
+
+        if not user_input.isdigit():
+            print("Please enter a valid choice number.")
+            continue
+
+        choice_num = int(user_input)
+        selected = next((c for c in scene["choices"] if c[0] == choice_num), None)
+        if not selected:
+            print("Invalid choice.")
+            continue
+
+        action_effect(location, choice_num, actions_done)
+        location = selected[2]
+
+
+if __name__ == "__main__":
+    main()
