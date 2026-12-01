@@ -269,6 +269,32 @@ Hugget J = brings up about the ethical issues of modern big data. Raises the que
 Magnani = Artifical intelligence = the main point is that there is a gap between scientific literature and AI material. The issue stems from training data and how perspectives from the path, both good and bad, are closely tied and integrated together, which allows the biases mentioned in previous readings to play a role in its outcome. The benefits of AI primarily consist of faster work, easier access to archaeological information, and a lower skill threshold to work in the field. Methods are in place such as safeguards for training data and output. Specifically in archaeology, it seems it's idneitifed sites, rock art, artifacts scatters, and rock layers (stratigraphy)
 
 
+Date: 2026 11 18:        
+WEEK 10       
+Topic: AI     
+Notes:    
+Things can be guided to portray certain perspectives or options which restricts total options for learning. It essentially only teaches you about itself. Like game with limited options like Pajama Sam.
+Virtual worlds mark out humans as humans. You can define virtual worlds as something like setting a stage and putting on a show. This applies to structured or digital spaces. This can be linear or non-linear storytelling.
+Mills kelly  banned some guy from Wikipedia for false editing.  
+Hub and spoke model = organizes connections as radial "spokes" linking outlying points to a central hub
+Devil in the white city = telling a true story entirely but framing it through a story based structure.
+The desire to create is about the desure to fill a void which cant be filled by building theories and possibilities.
+
+Play is a good example of enjoyment and reason of action.
+Magic circle = being inside the mindset of a game.
+Bernard suits in 1978, came up with the idea that playing a game is to overcome unnecessary obstacles. Theres playing for the journey and playing for a goal. LIke temporary adoption of agency. This means historical games is creation of agency of the past.
+Ethical games = games where your choices matter and effect the outcome of the story
+Persuasive games =
+Games make arguments about the world and that speaks most thoroughly through the rules. Like kill a certain person vs. killing anyone you like. LIke in CIV 4, native-based countries had certain abilities disabled, creating physically encoded colonialism.
+Authenticity is the least important part of a game if youre actually about it. Usually people determine it based of the look or inclusion of certain things rather than the rules imposed into the game.
+
+Curation =  implies a choice to determine something and they are weighted against eachother in their closed system.
+
+Crash of 1983 = cartridges are sold everywhere. One year ET was released but it was such a poorly made game that it (among others) deflated lots of the air in the game industry bubble. Companies then later came in like Nintendo and cut the market more clearly based on gendered standards..
+Archaeology of video games =  cartridges and marketing, in video games is methods to understand the virtual world, through video games, it is like Lara Croft or Minecraft, then in communication is like teaching or outreach.   
+_____________________________________
+readings:   
+
 
 
 
