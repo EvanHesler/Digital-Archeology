@@ -293,7 +293,13 @@ Curation =  implies a choice to determine something and they are weighted agains
 Crash of 1983 = cartridges are sold everywhere. One year ET was released but it was such a poorly made game that it (among others) deflated lots of the air in the game industry bubble. Companies then later came in like Nintendo and cut the market more clearly based on gendered standards..
 Archaeology of video games =  cartridges and marketing, in video games is methods to understand the virtual world, through video games, it is like Lara Croft or Minecraft, then in communication is like teaching or outreach.   
 _____________________________________
-readings:   
+readings: 
+Edward Gonzalez = did a project in Rosewood Florida. Did methodologies such as high quality images, immersing users (virtual world), virtual can interact with physical.      
+Shawn Graham = ethics of Archeogaming = approaching a new environment remains the same whether virtual or not, and approach in an equivalent way to both human representative characters and the environment. This can stem from the most basic of things, like looting and its connotations in physical and instrisic use in games. This is also considering how player are a ethical agent for the person playing. Additionally, the claim is that providing consequence, whether good or bad, is ethical. An example is from the BioShock series, in which the outcome, whether killing or sparing, results in the same reward. Also similar to killing the polar octopus in the glacier zone of Dave the Diver. But then again, I'm unsure how the ethical implications apply to different situations, like imposing opposite consequences to different ethical situations or alleviating negative ethical situations from their consequence. A second perspective is the ethical role we assign to entities within the game, ultimately concluding that other entities should have the same level of consideration as the player character.          
+Its also suggested that a not fully made moral compass can be influenced by games with. This is because the player aims to explore the setting and the boundaries of their ethical understanding. In archeology though it allows the exploration of ethics in a testable manner.               
+  Archeogaming =            
+  virtual world = human worlds thorugh a virtual nature.                  
+  Dennis quote = video games 'are viable spaces in which to study material culture, recognizing that created cultures are     the inherited product of cultural influences from within our own "real" world.'   
 
 
 
