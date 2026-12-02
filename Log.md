@@ -220,7 +220,7 @@ I believe 5 is the most common instance. 4 and 3 is most common for building or 
 
 Date: 2026 11 18:     
 WEEK 8  
-Topic: AI  
+Topic:  
 Notes:  
 Bartlett = some architecture person who designed carleton  
 Space syntax = gives a way to examine how social life is lived in these places  
@@ -271,7 +271,7 @@ Magnani = Artifical intelligence = the main point is that there is a gap between
 
 Date: 2026 11 18:        
 WEEK 10       
-Topic: AI     
+Topic: Games     
 Notes:    
 Things can be guided to portray certain perspectives or options which restricts total options for learning. It essentially only teaches you about itself. Like game with limited options like Pajama Sam.
 Virtual worlds mark out humans as humans. You can define virtual worlds as something like setting a stage and putting on a show. This applies to structured or digital spaces. This can be linear or non-linear storytelling.
