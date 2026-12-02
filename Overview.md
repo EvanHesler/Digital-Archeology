@@ -35,3 +35,7 @@ Week 7
 Week 8
 Datasets drastically influence AI models in manners we cannot generally predict. This is based on how we would consider objects, but the AI may consider the total aspect, including irrelevant data like the background, instead of the subject of focus. It is also incredibly important to consider how data connects together and what ties pieces of information together to make them connected in the way that correctly matters (eg. the name cannot be an aspect of correlation, as they are entirely distinct; however, a person would be a connecting factor. The concept applied by the AI also applies to datasets in general, with the relation being the most important part, as this can influence the shape of the graph and the output layer when looking at things like centrality and others.  
 
+
+Week 10
+This week explored how video games create virtual worlds through their rules, structures, and limitations, and how these environments can reflect perspectives and biases from the real world. The choices available to players, as well as those that are restricted, can influence how they understand a setting and interact with the entities within it. This connects to the discussion of ethics and agency, particularly how games can establish moral expectations through their mechanics and the consequences assigned to certain actions. An important consideration is how we define and approach virtual environments as archaeological spaces, and whether the same ethical expectations applied to physical environments should also apply to their virtual counterparts.
+
