@@ -61,3 +61,4 @@ Currently : sections made, data needs to be added, Add high leaf zones to all ar
 
 It seems the description section I found and mentioned in the consolidation is now gone
 Points are added but looking at them shows obvious correlation, this draws into question the use of T testing or chi square.
+The data points now have their coordinates translated from the x and y values of the GIS however they are so centralized in certain areas the only conlcusion that can be gathered from centrality math is that its highly centralized, going to get results during Dec 7:
