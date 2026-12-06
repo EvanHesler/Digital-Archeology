@@ -57,8 +57,8 @@ instead I am opting to abandon the mapping method previously deployed and dierct
 this is the current link
 https://fieldmaps.arcgis.app/?itemID=74f7ca36b04f43d89716e76413dcd812&referenceContext=open&portalURL=https%3A%2F%2Fcarleton-u.maps.arcgis.com
 https://library.carleton.ca/services/arcgis-pro   follow this link half the page down  
-Currently : sections made, data needs to be added, Add high leaf zones to all areas, add clear tables as points, add rock entries at points, add trash nodes with descriptions of what it is, Also possible outline the paths as a layer
-
-It seems the description section I found and mentioned in the consolidation is now gone
-Points are added but looking at them shows obvious correlation, this draws into question the use of T testing or chi square.
-The data points now have their coordinates translated from the x and y values of the GIS however they are so centralized in certain areas the only conlcusion that can be gathered from centrality math is that its highly centralized, going to get results during Dec 7:
+Currently : sections made, data needs to be added, Add high leaf zones to all areas, add clear tables as points, add rock entries at points, add trash nodes with descriptions of what it is, Also possible outline the paths as a layer     
+        
+It seems the description section I found and mentioned in the consolidation is now gone. This how now been adjusted to be included in the dataset docucument with x and y values taken from the ARCGISonlie       
+Points are added but looking at them shows obvious correlation, this draws into question the use of T testing or chi square.        
+The data points now have their coordinates translated from the x and y values of the GIS however they are so centralized in certain areas the only conlcusion that can be gathered from centrality math is that its highly centralized, going to get results during Dec 7:     
