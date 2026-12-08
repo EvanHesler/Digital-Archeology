@@ -105,6 +105,19 @@ footer {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+html,
+body,
+body > header,
+body > nav,
+body > main,
+body > footer {
+  background: #f3f5f2 !important;
+  background-color: #f3f5f2 !important;
+}
+
+body {
+  min-height: 100vh;
+}
 </style>
 
 <header>
