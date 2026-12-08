@@ -9,9 +9,14 @@
   --note: #e6efe9;
 }
 * { box-sizing: border-box; }
-html {
-  min-height: 100%;
-  background-color: #f3f5f2;
+html,
+body {
+  background: #f3f5f2 !important;
+  background-color: #f3f5f2 !important;
+}
+
+body > * {
+  background-color: #f3f5f2 !important;
 }
 
 body {
