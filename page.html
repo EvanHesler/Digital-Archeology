@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Wear and Tear in a Public Park</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Wear and Tear in a Public Park: Human Preference vs. Intended Use at Vincent Massey Park</h1>
+      <p class="byline">Evan Hesler · CLCV 3000 · December 2026</p>
+    </div>
+  </header>
+  <nav aria-label="Main navigation">
+    <div class="wrap">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/paradata.html' | relative_url }}">Paradata</a>
+      <a href="{{ '/dataset.html' | relative_url }}">Dataset</a>
+      <a href="{{ '/exercises.html' | relative_url }}">Exercises</a>
+    </div>
+  </nav>
+  <main class="page-main">
+    <div class="wrap">
+      <h2>{{ page.title }}</h2>
+      {{ content }}
+    </div>
+  </main>
+  <footer><div class="wrap">Evan Hesler · CLCV 3000 · Data collected at Vincent Massey Park</div></footer>
+</body>
+</html>
