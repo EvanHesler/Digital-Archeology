@@ -1,3 +1,9 @@
+---
+layout: page
+title: Paradata
+permalink: /paradata.html
+---
+
 ## 1. Success: Using the park map as a spatial reference
 
 Using an existing map of Massey Park as the basis for identifying and plotting different areas was a successful methodological decision. Rather than treating the park as one continuous space, the map provided a consistent reference for dividing it into sections and identifying the locations of relevant features. This made it easier to organize observations geographically and establish relationships between different areas. It also provided a way to communicate the results visually, allowing patterns in debris, desire paths, and park usage to be understood in relation to the physical layout of the park. It also assisted in initial dataset development by making it easier to categorize observations by area.
