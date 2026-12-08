@@ -1,7 +1,6 @@
                     
 ---
 title: Exercises
-permalink: /exercises.html
 ---
 
 <style>
