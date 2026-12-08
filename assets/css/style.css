@@ -50,3 +50,35 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
 .page-main h2 { margin-top: 2rem; }
 .page-main table { display: block; overflow-x: auto; }
 .page-main .table-note { font-family: var(--sans); color: var(--muted); font-size: .9rem; }
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1.5rem;
+}
+
+.table-container table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.table-container th,
+.table-container td {
+  border: 1px solid var(--line);
+  padding: 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table-container th {
+  background: var(--note);
+  color: var(--accent);
+}
+
+.table-container tr:nth-child(even) {
+  background: #eaf0eb;
+}
