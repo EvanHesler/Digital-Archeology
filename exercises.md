@@ -1,8 +1,3 @@
-                    
----
-title: Exercises
----
-
 <style>
 :root {
   --bg: #f3f5f2;
