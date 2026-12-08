@@ -225,7 +225,7 @@ footer {
         <tr><td>5</td><td>-75.696789</td><td>45.377517</td><td>litter</td><td>high</td><td>mic stand</td></tr>
         <tr><td>5</td><td>-75.696655</td><td>45.377630</td><td>Pavilion</td><td>high</td><td>3 roof size, roughly 9 picnic tables underneath</td></tr>
         <tr><td>5</td><td>-75.698964</td><td>45.376778</td><td>Pavilion</td><td>high</td><td>2 roof size, roughly 6 picnic tables underneath</td></tr>
-        <tr><td>5</td><td>-75.698917</td><td>45.376779</td><td>high</td><td></td><td>streamer piece by post</td></tr>
+        <tr><td>5</td><td>-75.698917</td><td>45.376779</td><td>litter</td><td>high</td><td>streamer piece by post</td></tr>
         <tr><td>5</td><td>-75.698919</td><td>45.376771</td><td>litter</td><td>high</td><td>popped balloon by post</td></tr>
         <tr><td>5</td><td>-75.698104</td><td>45.376538</td><td>notably clear table</td><td>moderate</td><td>surrounding tables were covered in leaves</td></tr>
         <tr><td>5</td><td>-75.698095</td><td>45.376507</td><td>notably clear table</td><td>moderate</td><td>surrounding tables were covered in leaves</td></tr>
