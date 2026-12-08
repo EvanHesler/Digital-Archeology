@@ -1,15 +1,9 @@
 :root{
-  --bg:#f3f5f2; --surface:#ffffff; --ink:#1e2a24; --muted:#56655d;
+  --bg:#f3f5f2; --surface:#f3f5f2; --ink:#1e2a24; --muted:#56655d;
   --accent:#2f5d46; --line:#cfd8d2; --note:#e6efe9;
   --serif:Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#141a17; --surface:#1c2420; --ink:#e6ece8; --muted:#9fb0a6;
-    --accent:#7fc6a0; --line:#2f3b35; --note:#22302a; color-scheme:dark;
-  }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
