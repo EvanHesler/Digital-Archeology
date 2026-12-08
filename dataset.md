@@ -1,10 +1,4 @@
----
-layout: page
-title: Dataset
-permalink: /dataset.html
----
 
-The following table reproduces the observations supplied for the project. The original column order has been retained.
 
 | Section area | X | Y | Feature | Estimated usage | Details |
 |---:|---:|---:|---|---|---|
