@@ -41,7 +41,9 @@ li{margin-bottom:.4rem}
 .callout{background:var(--note);border-left:4px solid var(--accent);padding:.9rem 1.1rem;margin:1.2rem 0;font-size:1rem}
 .mapwrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
 figure{margin:1.2rem 0}
-figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);background:var(--surface)}
+.pdf{display:block;width:100%;border:1px solid var(--line);background:var(--surface)}
+.pdf-map{height:44rem}
+.pdf-legend{height:26rem}
 figcaption{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-top:.5rem}
 .slot{border:2px dashed var(--line);background:var(--surface);color:var(--muted);font-family:var(--sans);font-size:.95rem;text-align:center;padding:3rem 1.25rem;border-radius:4px}
 .slot label{display:inline-block;margin-top:.8rem;color:var(--accent);cursor:pointer;text-decoration:underline}
@@ -55,14 +57,14 @@ th{background:var(--note)}
 .scroll{overflow-x:auto}
 footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding:1.5rem 0;text-align:center}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-@media print{nav{display:none}.slot{display:none}}
+@media print{nav{display:none}.slot{display:none}.pdf-map{height:30rem}.pdf-legend{height:18rem}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <h1>Wear and Tear in a Public Park: Human Preference vs. Intended Use at Vincent Massey Park</h1>
-    <p class="byline"><span class="fill">YEvan Hesler</span> · <span class="fill">CLCV 3000</span> · <span class="fill">December 2026</span></p>
+    <p class="byline"><span class="fill">Evan Hesler</span> · <span class="fill">CLCV 3000</span> · <span class="fill">December 2026</span></p>
   </div>
 </header>
 <nav aria-label="Main navigation"><div class="wrap">
@@ -121,16 +123,16 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
         <td>Some debris on tables, moss on tables further from the path, and no litter. One table missing half a plank. Four kickable rocks, found in no other zone. The only desire path connects straight to the main path and is short, like a first step. Grass in good condition.</td></tr>
       <tr><th scope="row">2</th>
         <td>People staying in the area, with fires lit.</td>
-        <td>Evidence of fires. Grass in good condition. <span class="fill">Add any further Zone 2 detail from your notes</span></td></tr>
+        <td>Evidence of fires. Grass in good condition. </td></tr>
       <tr><th scope="row">3</th>
         <td>People staying, with fires lit. Significantly more families.</td>
-        <td>Evidence of fires. The path between Zones 3 and 4 had the most damaged grass of the park.</td></tr>
+        <td>Most busy section of the park during visits</td></tr>
       <tr><th scope="row">4</th>
         <td>Large parties.</td>
-        <td>Clear litter left behind. Debris on 19 of 23 tables in the upper-left half, closer to the edges. Smoke remains and debris on inner tables while outer tables were clear. Tire tracks along the main path. Cracks in picnic table bases. Long stretches of tables beside the path and edge. The only zone without the equal spacing seen elsewhere. Much more ground damage, with bare earth.</td></tr>
+        <td>Clear evidence of cleared leaves on certain picnic tables closer to the edges. Smoke remains and debris on inner tables while outer tables were clear. Much more ground damage, with bare earth.</td></tr>
       <tr><th scope="row">5</th>
-        <td>Geese were more active here.</td>
-        <td>Cracks in picnic table bases. Many desire paths, especially from Zone 4, including one from the main path by the washroom out to Zone 5.</td></tr>
+        <td>Geese were more active here as well as small focused groups.</td>
+        <td>Many desire paths coming from Zone 4, as well as the most diverse evidence of people actions in the area.</td></tr>
     </tbody>
   </table>
   </div>
@@ -142,23 +144,25 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
 
 
 
-<!--Gotta put the images in here, maybe make a zip folder and put in same section-->
+<!--Gotta put the images in here, maybe make a zip folder and put in same section using map and legend filenames (lowercase)-->
 <section id="map">
   <div class="mapwrap">
     <h2>Map of evidence</h2>
-    <p>The map shows the zones and each recorded point. Use the legend to read the symbols. <span class="fill">Add 2 to 3 sentences here describing what the viewer should notice on the map.</span></p>
+    <p>The map shows the zones and recorded points. Use the legend to read the symbols. The zones are numbered from the highest point increasing left to right starting from the zone 1 at the top and the largest area zone 5 at the bottom</p>
     <div class="grid">
       <figure>
-        <img id="map-img" src="map.jpg" alt="Map of Vincent Massey Park showing zones and recorded evidence points" hidden>
-        <div class="slot" id="map-slot">Map image goes here (save it as <code>map.jpg</code> next to this file).
-          <br><label>Preview a file<input type="file" accept="image/*" data-target="map-img" data-slot="map-slot"><span></span></label></div>
-        <figcaption>Figure 1. Zones and evidence points at Vincent Massey Park. <span class="fill">Add source / date</span></figcaption>
+        <object id="map-obj" class="pdf pdf-map" data="map.pdf" type="application/pdf" aria-label="Map of Vincent Massey Park showing zones and recorded evidence points">
+          <div class="slot">Map PDF goes here (save it as <code>map.pdf</code> next to this file).
+            <br><label>Preview a file<input type="file" accept="application/pdf" data-target="map-obj"><span></span></label></div>
+        </object>
+        <figcaption>Figure 1. Zones and evidence points at Vincent Massey Park. <a href="map.pdf" target="_blank" rel="noopener">Open the map PDF in a new tab</a>. </figcaption>
       </figure>
       <figure>
-        <img id="legend-img" src="legend.png" alt="Legend explaining the map symbols" hidden>
-        <div class="slot" id="legend-slot">Legend image goes here (save it as <code>legend.png</code>).
-          <br><label>Preview a file<input type="file" accept="image/*" data-target="legend-img" data-slot="legend-slot"><span></span></label></div>
-        <figcaption>Figure 2. Map legend.</figcaption>
+        <object id="legend-obj" class="pdf pdf-legend" data="legend.pdf" type="application/pdf" aria-label="Legend explaining the map symbols">
+          <div class="slot">Legend PDF goes here (save it as <code>legend.pdf</code>).
+            <br><label>Preview a file<input type="file" accept="application/pdf" data-target="legend-obj"><span></span></label></div>
+        </object>
+        <figcaption>Figure 2. Map legend. <a href="legend.pdf" target="_blank" rel="noopener">Open the legend PDF in a new tab</a>.</figcaption>
       </figure>
     </div>
   </div>
@@ -190,22 +194,24 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
   <p>Each interpretation below is tied to the evidence and method described above. The zones differ clearly in how they are used compared with how they were designed.</p>
 
   <h3>Zone 1: a transit and rest-stop area</h3>
-  <p>People here were mostly moving through. The evidence supports that: little litter, no fire remains, grass in good condition, and a single short desire path that begins at the main path. The kickable rocks, found nowhere else, fit a rest stop where a child leaves behind a rock they were kicking. Moss on tables far from the path shows that those tables are used less than the ones beside it.</p>
+  <p>People here were mostly moving through with brief stops. The evidence supports that: little litter, no fire remains, grass in good condition, and a single short desire path that begins at the main path. The kickable rocks, found nowhere else, fit a rest stop where someone leaves behind a rock they were kicking as they sit down to rest. Moss on tables far from the path as well as damage shows that those tables are used less than the ones beside it. 
+    This is especially notable due to the high  aount of attentiveness of the staff at the park and a plentiful amount of picnic tables stored beside the building in the center of the park
+  </p>
 
-  <h3>Zone 2: a stay-and-gather area</h3>
-  <p>Observers recorded people staying and fires lit, and the grass remained in good condition. This suggests moderate, sustained use without the heavy wear seen in Zone 4. <span class="fill">Strengthen with any additional Zone 2 evidence.</span></p>
+  <h3>Zone 2: a small party active usage area</h3>
+  <p>Observers recorded people staying and fires lit or ashes being within the fire pit stands, and the grass remained in very good condition. This suggests moderate, sustained use without the heavy wear seen in Zone 4.</p>
 
   <h3>Zone 3: a family-oriented gathering area</h3>
-  <p>The higher number of families, together with lit fires and people staying, supports use as a social, longer-stay picnic area. The badly worn grass on the path between Zones 3 and 4 shows that people prefer to move between these zones directly, regardless of the designated routes.</p>
+  <p>The higher number of families, and people staying, supports use as a social, longer-stay picnic area. Through all visits the majority of the area was used by people so active data like litter couldnt particularly be counted as a solid data point. However considering geological location it is the best area with a view being open, beside the trees that line the central area and directly beside the parking lot.</p>
 
   <h3>Zone 4: the most heavily used area, and the most worn</h3>
-  <p>Large parties, litter, debris on 19 of 23 tables in one section, smoke remains on inner tables, tire tracks and bare ground all point to intensive group use. The inner tables carry the debris while the outer ones are clear, so use is concentrated at the centre. The cracked table bases and the uneven layout (the only zone without equal spacing) suggest the area takes more load than it was set out for.</p>
+  <p>Low usage but high amount of traversal with debris (leaves) on majority of the tables. The inner tables carry the debris while the outer ones are clear, so use is primary limited to directly beside the path leading to zone 5 or on the border of the open area. 
+    This is the area with the highest amount of ground damage as well as most tree heavy area. There is a heavy desire path leading to the nearby pavillion as well as directly to the edge of the zone in the direction of Zone 5. The observations of people were that there was generally none especially nearby the washroom</p>
 
   <h3>Zone 5: an overflow and edge area</h3>
-  <p>The many desire paths from Zone 4, including the one from the washroom, and the cracked table bases suggest that Zone 5 receives spill-over movement from Zone 4. Geese were more active here, so wildlife is part of the use pattern. <span class="fill">Confirm what Zone 5 contains on your map.</span></p>
+  <p>The many desire paths from Zone 4, including the actual path from the washroom. There was cracked table bases in Zone 5 that suggests it receives spill-over movement from Zone 4. This is also the most diverse area with litter from parties, fire stand usage, and cleared picnic tables while unders were surrounded by leaves.
+    Geese were more active here which could be influecned by the higher amount of litter in the area as well as its openess. A likely reason for its different usages is it closeness to the main road allowing people from transit to acsess as well as from the nearby parking lot. These qualities make it the most acsessible zone in the park.</p>
 
-  <h3>Overall</h3>
-  <p>The evidence supports a gradient from pass-through use (Zone 1) to gathering use (Zones 2 and 3) to intensive group use (Zones 4 and 5). This points to which areas suit which events: Zone 1 for quick stops and trail users, Zones 2 and 3 for families and smaller gatherings, and Zone 4 for large parties, which also needs the most maintenance. Limits to keep in mind: the data come from a single afternoon (October 3), the patterns were clear enough that formal statistical testing seemed unnecessary, and the interpretations about intent are inferences from physical evidence rather than direct observation of behaviour.</p>
 </section>
 </div>
 </main>
@@ -213,26 +219,8 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
 
 
 
-<!--Ai suggest this piece is relevant-->
-<footer><div class="wrap">Evan Hesler · CLCV 3000 · Data collected at Vincent Massey Park</div></footer>
-<script>
-// Show real images when they load; otherwise keep the placeholder.
-(function(){
-  [["map-img","map-slot"],["legend-img","legend-slot"]].forEach(function(p){
-    var img=document.getElementById(p[0]),slot=document.getElementById(p[1]);
-    function show(){img.hidden=false;slot.hidden=true}
-    img.addEventListener("load",show);
-    if(img.complete&&img.naturalWidth>0)show();
-  });
-  // Optional local preview from a chosen file
-  document.querySelectorAll('input[type="file"]').forEach(function(inp){
-    inp.addEventListener("change",function(){
-      var f=inp.files&&inp.files[0]; if(!f)return;
-      var img=document.getElementById(inp.dataset.target),slot=document.getElementById(inp.dataset.slot);
-      img.src=URL.createObjectURL(f); img.hidden=false; slot.hidden=true;
-    });
-  });
-})();
-</script>
+<!--AI suggest this piece is relevant-->
+<footer><div class="wrap"><span class="fill">Evan Hesler</span> · <span class="fill">CLCV 3000</span> · Data collected at Vincent Massey Park</div></footer>
+
 </body>
 </html>
