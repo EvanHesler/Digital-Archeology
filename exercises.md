@@ -1,4 +1,4 @@
-
+                    
 ---
 title: Exercises
 permalink: /exercises.html
