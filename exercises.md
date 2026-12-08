@@ -9,9 +9,15 @@
   --note: #e6efe9;
 }
 * { box-sizing: border-box; }
+html {
+  min-height: 100%;
+  background-color: #f3f5f2;
+}
+
 body {
+  min-height: 100vh;
   margin: 0;
-  background: #f3f5f2;
+  background-color: #f3f5f2 !important;
   color: #1e2a24;
   font-family: Georgia, serif;
   line-height: 1.7;
@@ -62,6 +68,7 @@ main {
   max-width: 46rem;
   margin: 0 auto;
   padding: 0 1.25rem 4rem;
+  background-color: transparent;
 }
 h2 {
   font-size: 1.5rem;
