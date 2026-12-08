@@ -190,6 +190,5 @@ footer .wrap {
   <p> Through nearly all observations, there were park employees walking through the park, picking up trash, and replacing damaged picnic tables. This generally resulted in significantly less litter around the park by my hypothesis. This primarily meant less trash in non-actively used areas with those areas also not being acceptable since litter from them was not part of the park in such a instance but rather simply them which is ommitted from the dataset.</p>
 </section>
   
-</main>
 
 
