@@ -1,4 +1,8 @@
-
+---
+layout: page
+title: Dataset
+permalink: /dataset.html
+---
 
 | Section area | X | Y | Feature | Estimated usage | Details |
 |---:|---:|---:|---|---|---|
