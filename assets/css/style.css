@@ -82,3 +82,13 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
 .table-container tr:nth-child(even) {
   background: #eaf0eb;
 }
+
+.original-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: none;
+  filter: none;
+  transform: none;
+  image-rendering: auto;
+}
