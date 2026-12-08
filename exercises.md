@@ -22,7 +22,7 @@ body {
   line-height: 1.7;
 }
 header {
-  background: var(--surface);
+  background: #f3f5f2;
   border-bottom: 3px solid var(--accent);
 }
 .wrap {
