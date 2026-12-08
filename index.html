@@ -151,12 +151,13 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
     <p>The map shows the zones and recorded points. Use the legend to read the symbols. The zones are numbered from the highest point increasing left to right starting from the zone 1 at the top and the largest area zone 5 at the bottom</p>
     <div class="grid">
       <figure>
-        <object id="map-obj" class="pdf pdf-map" data="map.pdf" type="application/pdf" aria-label="Map of Vincent Massey Park showing zones and recorded evidence points">
-          <div class="slot">Map PDF goes here (save it as <code>map.pdf</code> next to this file).
-            <br><label>Preview a file<input type="file" accept="application/pdf" data-target="map-obj"><span></span></label></div>
-        </object>
-        <figcaption>Figure 1. Zones and evidence points at Vincent Massey Park. <a href="map.pdf" target="_blank" rel="noopener">PLease open map in another tab as its rendered with higher saturation</a>. </figcaption>
-      </figure>
+      <img
+        src="map.png"
+        alt="Map of Vincent Massey Park"
+        class="original-image"
+      >
+      <figcaption>Figure 1. Map of Vincent Massey Park, open in second tab if overly saturated.</figcaption>
+    </figure>
       <figure>
         <object id="legend-obj" class="pdf pdf-legend" data="legend.pdf" type="application/pdf" aria-label="Legend explaining the map symbols">
           <div class="slot">Legend PDF goes here (save it as <code>legend.pdf</code>).
