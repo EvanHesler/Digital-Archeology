@@ -179,13 +179,15 @@ footer .wrap {
 <section id="reflection">
   <h2>Process reflection</h2>
   <h3>Success: the park map as a spatial reference</h3>
-  <p>Building on an existing map let me divide the park into comparable sections instead of treating it as one space. It organised observations by area, supported early dataset design, and gave me a way to communicate patterns in debris, desire paths and park use in relation to the physical layout.</p>
+  <p>Building on an existing map let me divide the park into comparable sections instead of treating it as one space. It organized observations by area, supported early dataset design, and gave me a way to communicate patterns in debris, desire paths and park use in relation to the physical layout.</p>
   <h3>Success: a classification system for physical evidence</h3>
-  <p>Defining categories such as debris around tables, litter type, desire paths and wear helped me separate what I could observe from what I interpreted. Organising these into a dataset made comparison between zones possible. An early open description field also led to two useful categories: used tables and kickable rocks. The challenge was deciding which characteristics were relevant and how to categorise them consistently.</p>
+  <p>Defining categories such as debris around tables, litter type, desire paths and wear helped me separate what I could observe from what I interpreted. Organizing these into a dataset made comparison between zones possible. An early open description field also led to two useful categories: used tables and kickable rocks. The challenge was deciding which characteristics were relevant and how to categorize them consistently.</p>
   <h3>Challenge: scripts and plotting that went unused</h3>
   <p>The x/y coordinate fields and the mapping script I wrote added complexity without improving the result, because the GIS already provided point placement and direct plotting worked best. The lesson is that digital tools do not automatically improve archaeological documentation: a tool should be chosen for how well it represents the evidence, not for how technical it is.</p>
   <h3>Challenge: scoping the dataset</h3>
   <p>The park has a large grid of near-identical picnic tables, but the tables matter only for the debris and activity around them. Recording every feature would have buried useful context, while recording too little would have removed it. This fits the course reading on big and small data and the importance of context over quantity. It was also a practical limit, since my mapping method could not be precise enough for every table. These choices shape which human activity becomes visible in the data.</p>
+  <h3>Minor Challenge: Cleanliness</h3>
+  <p> Through nearly all observations, there were park employees walking through the park, picking up trash, and replacing damaged picnic tables. This generally resulted in significantly less litter around the park by my hypothesis. This primarily meant less trash in non-actively used areas with those areas also not being acceptable since litter from them was not part of the park in such a instance but rather simply them which is ommitted from the dataset.</p>
 </section>
   
 </main>
