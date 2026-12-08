@@ -150,13 +150,29 @@ footer{font-family:var(--sans);font-size:.85rem;color:var(--muted);border-top:1p
     <h2>Map of evidence</h2>
     <p>The map shows the zones and recorded points. Use the legend to read the symbols. The zones are numbered from the highest point increasing left to right starting from the zone 1 at the top and the largest area zone 5 at the bottom</p>
     <div class="grid">
-      <figure>
-      <img
-        src="map.pdf"
-        alt="Map of Vincent Massey Park"
-        class="original-image"
+     <figure>
+      <object
+        id="map-obj"
+        class="pdf pdf-map"
+        data="map.pdf"
+        type="application/pdf"
+        aria-label="Map of Vincent Massey Park showing zones and recorded evidence points"
       >
-      <figcaption>Figure 1. Map of Vincent Massey Park, open in second tab if overly saturated.</figcaption>
+        <div class="slot">
+          Map PDF could not be displayed.
+          <br>
+          <a href="map.pdf" target="_blank" rel="noopener">
+            Open the original map PDF in a new tab
+          </a>
+        </div>
+      </object>
+    
+      <figcaption>
+        Figure 1. Map of Vincent Massey Park.
+        <a href="map.pdf" target="_blank" rel="noopener">
+          Open the original PDF in a new tab
+        </a>.
+      </figcaption>
     </figure>
       <figure>
         <object id="legend-obj" class="pdf pdf-legend" data="legend.pdf" type="application/pdf" aria-label="Legend explaining the map symbols">
