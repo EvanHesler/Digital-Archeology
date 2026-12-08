@@ -162,7 +162,7 @@ footer {
 
 <header class="site-header">
   <div class="wrap">
-    <h1>Wear and Tear in a Public Park: Human Preference vs. Intended Use at Vincent Massey Park</h1>
+    <h1>Human Preference vs. Intended Use at Vincent Massey Park</h1>
     <p class="byline">Evan Hesler · CLCV 3000 · December 2026</p>
   </div>
 </header>
