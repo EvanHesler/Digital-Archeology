@@ -1,4 +1,10 @@
 
+---
+layout: page
+title: Paradata
+permalink: /paradata.html
+---
+
 <style>
 :root {
   --bg: #f3f5f2;
