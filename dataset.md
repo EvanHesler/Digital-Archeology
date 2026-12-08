@@ -1,4 +1,16 @@
 
+---
+title: Dataset
+permalink: /dataset.html
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dataset | Wear and Tear in a Public Park</title>
+
 <style>
 :root {
   --bg: #f3f5f2;
@@ -14,25 +26,22 @@
   box-sizing: border-box;
 }
 
-/* Entire page background */
-html {
+html, body {
   min-height: 100%;
-  background: #f3f5f2 !important;
-}
-
-body {
-  min-height: 100vh;
   margin: 0;
-  background: #f3f5f2 !important;
-  background-color: #f3f5f2 !important;
+  background: #f3f5f2;
   color: #1e2a24;
   font-family: Georgia, serif;
   line-height: 1.7;
 }
 
+body {
+  min-height: 100vh;
+}
+
 /* Header */
 header {
-  background: #f3f5f2 !important;
+  background: #f3f5f2;
   border-bottom: 3px solid var(--accent);
 }
 
@@ -64,7 +73,7 @@ h1 {
 nav {
   font-family: system-ui, sans-serif;
   font-size: .9rem;
-  background: #f3f5f2 !important;
+  background: #f3f5f2;
   border-bottom: 1px solid var(--line);
 }
 
@@ -87,46 +96,59 @@ nav a:hover {
 
 /* Main content */
 main {
-  max-width: 46rem;
+  max-width: 100%;
   margin: 0 auto;
   padding: 0 1.25rem 4rem;
-  background: #f3f5f2 !important;
+  background: #f3f5f2;
 }
 
 h2 {
+  max-width: 46rem;
+  margin: 2.5rem auto 1rem;
   font-size: 1.5rem;
-  margin: 2.5rem 0 .75rem;
   padding-left: .8rem;
   border-left: 4px solid var(--accent);
   line-height: 1.25;
 }
 
-h3 {
+/* HTML table */
+.table-container {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem auto;
+  border: 1px solid var(--line);
+}
+
+table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
   font-family: system-ui, sans-serif;
-  font-size: 1.02rem;
-  margin: 1.6rem 0 .3rem;
+  font-size: .85rem;
+  line-height: 1.5;
+  background: #f3f5f2;
+}
+
+th, td {
+  padding: .75rem;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--note);
   color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
 }
 
-p {
-  margin: 0 0 1rem;
+tbody tr:nth-child(even) {
+  background: #eaf0eb;
 }
 
-ul, ol {
-  padding-left: 1.4rem;
-}
-
-li {
-  margin-bottom: .4rem;
-}
-
-/* Callout boxes retain their separate green background */
-.callout {
-  background: var(--note) !important;
-  border-left: 4px solid var(--accent);
-  padding: .9rem 1.1rem;
-  margin: 1.2rem 0;
-  font-size: 1rem;
+tbody tr:hover {
+  background: var(--note);
 }
 
 /* Footer */
@@ -134,31 +156,24 @@ footer {
   font-family: system-ui, sans-serif;
   font-size: .85rem;
   color: var(--muted);
-  background: #f3f5f2 !important;
+  background: #f3f5f2;
   border-top: 1px solid var(--line);
   padding: 1.5rem 0;
   text-align: center;
 }
 
-/* Keep the page background on layout containers */
-header .wrap,
-nav .wrap,
-main,
-footer .wrap {
-  background-color: #f3f5f2 !important;
-}
-
-/* Keyboard accessibility */
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 </style>
+</head>
 
+<body>
 
 <header>
   <div class="wrap">
-    <h1> Exercises That assisted with development</h1>
+    <h1>Wear and Tear in a Public Park: Human Preference vs. Intended Use at Vincent Massey Park</h1>
     <p class="byline">Evan Hesler · CLCV 3000 · December 2026</p>
   </div>
 </header>
@@ -173,41 +188,61 @@ footer .wrap {
 </nav>
 
 <main>
-  <div class="wrap">
 
-    <h2>Dataset</h2>
+  <h2>Dataset</h2>
 
-    <div markdown="1" class="table-container">
+  <div class="table-container">
 
-      | Section area | X | Y | Feature | Estimated usage | Details |
-      |---:|---:|---:|---|---|---|
-      | 1 | -75.697291 | 45.379394 | rocks under table | minimal | . |
-      | 1 | -75.696958 | 45.379389 | rocks under table | minimal | . |
-      | 1 | -75.697173 | 45.379218 | rocks under table | minimal | . |
-      | 1 | -75.697153 | 45.379687 | rocks under table | minimal | . |
-      | 4 | -75.697869 | 45.378103 | rocks under table | minimal | . |
-      | 2 | -75.698017 | 45.378691 | occasional | fire stand | was in semi-active use during recording |
-      | 4 | -75.697932 | 45.377864 | notably clear table | minimal | surrounding tables were covered in leaves |
-      | 4 | -75.697963 | 45.377828 | notably clear table | minimal | surrounding tables were covered in leaves |
-      | 4 | -75.697932 | 45.377864 | notably clear table | minimal | surrounding tables were covered in leaves |
-      | 4 | -75.698042 | 45.377823 | notably clear table | minimal | surrounding tables were covered in leaves |
-      | 4 | -75.698063 | 45.377823 | notably clear table | minimal | surrounding tables were covered in leaves |
-      | 5 | -75.697869 | 45.378103 | litter | high | food wrapper |
-      | 5 | -75.696687 | 45.377628 | litter | high | food wrapper |
-      | 5 | -75.696725 | 45.377612 | litter | high | ribbon |
-      | 5 | -75.696716 | 45.377600 | litter | high | tissue paper |
-      | 5 | -75.696662 | 45.377579 | litter | high | food wrapper |
-      | 5 | -75.696789 | 45.377517 | litter | high | mic stand |
-      | 5 | -75.696655 | 45.377630 | Pavilion | high | 3 roof size, roughly 9 picnic tables underneath |
-      | 5 | -75.698964 | 45.376778 | Pavilion | high | 2 roof size, roughly 6 picnic tables underneath |
-      | 5 | -75.698917 | 45.376779 | high |  | streamer piece by post |
-      | 5 | -75.698919 | 45.376771 | litter | high | popped balloon by post |
-      | 5 | -75.698104 | 45.376538 | notably clear table | moderate | surrounding tables were covered in leaves |
-      | 5 | -75.698095 | 45.376507 | notably clear table | moderate | surrounding tables were covered in leaves |
-      | 5 | -75.697477 | 45.376602 | minimal | fire stand | there were more ashes present than in other fire stands |
-      | 5 | -75.694538 | 45.377444 | litter | moderate | cement block for holding down balloons |
+    <table>
+      <thead>
+        <tr>
+          <th>Section area</th>
+          <th>X</th>
+          <th>Y</th>
+          <th>Feature</th>
+          <th>Estimated usage</th>
+          <th>Details</th>
+        </tr>
+      </thead>
 
-    </div>
+      <tbody>
+        <tr><td>1</td><td>-75.697291</td><td>45.379394</td><td>rocks under table</td><td>minimal</td><td>.</td></tr>
+        <tr><td>1</td><td>-75.696958</td><td>45.379389</td><td>rocks under table</td><td>minimal</td><td>.</td></tr>
+        <tr><td>1</td><td>-75.697173</td><td>45.379218</td><td>rocks under table</td><td>minimal</td><td>.</td></tr>
+        <tr><td>1</td><td>-75.697153</td><td>45.379687</td><td>rocks under table</td><td>minimal</td><td>.</td></tr>
+        <tr><td>4</td><td>-75.697869</td><td>45.378103</td><td>rocks under table</td><td>minimal</td><td>.</td></tr>
+        <tr><td>2</td><td>-75.698017</td><td>45.378691</td><td>occasional</td><td>fire stand</td><td>was in semi-active use during recording</td></tr>
+        <tr><td>4</td><td>-75.697932</td><td>45.377864</td><td>notably clear table</td><td>minimal</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>4</td><td>-75.697963</td><td>45.377828</td><td>notably clear table</td><td>minimal</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>4</td><td>-75.697932</td><td>45.377864</td><td>notably clear table</td><td>minimal</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>4</td><td>-75.698042</td><td>45.377823</td><td>notably clear table</td><td>minimal</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>4</td><td>-75.698063</td><td>45.377823</td><td>notably clear table</td><td>minimal</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>5</td><td>-75.697869</td><td>45.378103</td><td>litter</td><td>high</td><td>food wrapper</td></tr>
+        <tr><td>5</td><td>-75.696687</td><td>45.377628</td><td>litter</td><td>high</td><td>food wrapper</td></tr>
+        <tr><td>5</td><td>-75.696725</td><td>45.377612</td><td>litter</td><td>high</td><td>ribbon</td></tr>
+        <tr><td>5</td><td>-75.696716</td><td>45.377600</td><td>litter</td><td>high</td><td>tissue paper</td></tr>
+        <tr><td>5</td><td>-75.696662</td><td>45.377579</td><td>litter</td><td>high</td><td>food wrapper</td></tr>
+        <tr><td>5</td><td>-75.696789</td><td>45.377517</td><td>litter</td><td>high</td><td>mic stand</td></tr>
+        <tr><td>5</td><td>-75.696655</td><td>45.377630</td><td>Pavilion</td><td>high</td><td>3 roof size, roughly 9 picnic tables underneath</td></tr>
+        <tr><td>5</td><td>-75.698964</td><td>45.376778</td><td>Pavilion</td><td>high</td><td>2 roof size, roughly 6 picnic tables underneath</td></tr>
+        <tr><td>5</td><td>-75.698917</td><td>45.376779</td><td>high</td><td></td><td>streamer piece by post</td></tr>
+        <tr><td>5</td><td>-75.698919</td><td>45.376771</td><td>litter</td><td>high</td><td>popped balloon by post</td></tr>
+        <tr><td>5</td><td>-75.698104</td><td>45.376538</td><td>notably clear table</td><td>moderate</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>5</td><td>-75.698095</td><td>45.376507</td><td>notably clear table</td><td>moderate</td><td>surrounding tables were covered in leaves</td></tr>
+        <tr><td>5</td><td>-75.697477</td><td>45.376602</td><td>minimal</td><td>fire stand</td><td>there were more ashes present than in other fire stands</td></tr>
+        <tr><td>5</td><td>-75.694538</td><td>45.377444</td><td>litter</td><td>moderate</td><td>cement block for holding down balloons</td></tr>
+      </tbody>
+    </table>
 
   </div>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    Evan Hesler · CLCV 3000 · Data collected at Vincent Massey Park
+  </div>
+</footer>
+
+</body>
+</html>
