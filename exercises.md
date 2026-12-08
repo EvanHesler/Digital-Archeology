@@ -17,10 +17,9 @@ permalink: /exercises.html
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.08rem;
+  background: #f3f5f2;
+  color: #1e2a24;
+  font-family: Georgia, serif;
   line-height: 1.7;
 }
 header {
