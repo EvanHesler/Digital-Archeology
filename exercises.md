@@ -7,7 +7,7 @@ permalink: /exercises.html
 <style>
 :root {
   --bg: #f3f5f2;
-  --surface: #ffffff;
+  --surface: #f3f5f2;
   --ink: #1e2a24;
   --muted: #56655d;
   --accent: #2f5d46;
