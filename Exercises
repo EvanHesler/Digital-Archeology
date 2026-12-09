@@ -220,3 +220,51 @@ if __name__ == "__main__":
 ____________________________
 Alternate Idea
 Putting a room randomization apthway through Knossos where each direction is randomized to visit a random room unless you answer a certain riddle like define a labrys or you find Ariadne's thread.
+
+
+
+
+
+Date: 2026-12-09
+Topic: datasets?
+Below is a python file that can rewrite dimply requireing the name of the dataset in the datset file, originallly this was used for the Data Table of Čḯxʷicən Fish Bones data. 
+For this, I'm not sure the readings apply directly, as this is public access, but even so it ties back to big data and context mattering with disconnection between people and the data in larger datasets
+It also ties into the whole knowledge is owned by the community idea which is esily overlooked if its simply melded in as a population dataset as I denfinitly did not look though all 19000 entries or understand its information
+____________
+import csv
+
+# Input and output files
+filename = "dataset.csv"
+output_filename = "filtered_results.csv"
+
+
+# Keyword to search for
+keyword = "Osteichthyes"
+#Osteichthyes means bony fish
+
+# Count matching rows
+matches = 0
+
+# Open the original CSV and create the output CSV
+with open(filename, "r", encoding="utf-8-sig", newline="") as input_file:
+    with open(output_filename, "w", encoding="utf-8", newline="") as output_file:
+
+        reader = csv.reader(input_file)
+        writer = csv.writer(output_file)
+
+        for row in reader:
+
+            # Check if keyword appears in any column
+            if any(keyword.lower() in str(value).lower() for value in row):
+
+                # Write matching row to output file
+                writer.writerow(row)
+
+                matches += 1
+
+# Display results
+print(f"Search complete!")
+print(f"Keyword: {keyword}")
+print(f"Total matching rows: {matches}")
+print(f"Results saved to: {output_filename}")
+
