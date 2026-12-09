@@ -230,6 +230,7 @@ Topic: datasets?
 Below is a python file that can rewrite dimply requireing the name of the dataset in the datset file, originallly this was used for the Data Table of Čḯxʷicən Fish Bones data. 
 For this, I'm not sure the readings apply directly, as this is public access, but even so it ties back to big data and context mattering with disconnection between people and the data in larger datasets
 It also ties into the whole knowledge is owned by the community idea which is esily overlooked if its simply melded in as a population dataset as I denfinitly did not look though all 19000 entries or understand its information
+reagrding information online its the classic data concepts such as things last on the internet and can be esaily collected wether it be through the cookie system or collection from third parties, first parties, or the selling of such material like messages and images as was seen in Snowdens report about his time under goverment agencies.
 ____________
 import csv
 
