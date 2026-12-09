@@ -302,8 +302,38 @@ Its also suggested that a not fully made moral compass can be influenced by game
   Dennis quote = video games 'are viable spaces in which to study material culture, recognizing that created cultures are     the inherited product of cultural influences from within our own "real" world.'   
 
 
+Date: 2026 12 09:           
+WEEK 11            
+Topic: websites        
+Notes:         
+Similar to games having rules to guide you to take certain actions, reading structure and learned writing patterns can also display this quality.    
+Royal Society = an organization that received letters about new information to transcribe and print out. They also have reviews and such.   
+later  = editors make more edits over time. Then the copyright is signed over to the organization/publisher who takes that money to pay the employees of that organization and have a profit.     
+1970 = space race increases funding to scientific news organizations.   
+Previous web verion = forwards and backward knowledge of what sites support this    
+1993 = web becomes available with the goal of making information free.   
+1998 = Elsevier created the idea of subscription plans for access to journals as a bundle. But Elsevier itself doesnt do much wether editing or marketing. The supposed benefit is that the information gets out there to make a name for yourself however its now behind a paywall.     
+Shwartz = put a router into MIT servers to get jstore files which led to him getting charged with a form of terrorism. This is because of past fear of hackers and such from things like wargames of AI fears.     
+Data available on request = generally is not true due to excuses like, computer damage, simply not responding, saying its    gone.   
+Open context = provides unique links to each part of athing that is uploaded   
+Archaeology data services = UK archaeology site, things get their own permalins but is suspect to change,    
+     
+Requirement for fair work
+FAIR = findable, accessible, interoperable, readable. Data principles to codify requirements for data intended to serve the public in science and government      
+CARE = about good standing with a community = collective benefit, authority to control, responsibility, and ethics. About data governance,    
+________________________________________________________________________________     
+readings:    
+Gupta CARE pirinciples = there has previously beeen a lack in teh standards of sharing data. Open science seeks to enhance reproducability and reuse methods with no retrictions.
+Data governance pricniple FAIR = findable, accessible, interoperable, readable. Not the same as open but overlap can exist. Open methods can have methods like helicopter research design which is just observing and taking a method which only benifits one party.
+CARE = collective benefit, authority to control, responsibility, and ethics. An ethical framework for developing digital methods and data practices. Primarily in relation to human rights and readressing problematic practices. Focuses on value-based relationships, and usually knowledge is an owned asset.
+  C = Data ecosystems shall be designed and function in ways that enable Indigenous Peoples to derive benefit from the data
+  A = Indigenous Peoples’ rights and interests in Indigenous data must be recognized, and their authority to control such data be empowered.
+  R = Accountability requires meaningful and openly available evidence of these efforts and the benefits accruing to
+Indigenous Peoples.
+  E =Indigenous Peoples’ rights and well-being should be the primary concern at all stages of the data life cycle and across the data ecosystem
+OCAP = ownership, control, acsess, possesion
 
-
+being seen, being heard = global challanges take place in universities because  its a racialized site of knowledge meaning its where none white people have been historically excluded and biases in systems and such still exist? Somthing about archeology needs to be needed by a community for it to be of benifit to them.  
 
 
 
