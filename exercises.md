@@ -173,44 +173,20 @@ footer .wrap {
 </nav>
 
 <main>
-
-## Exercises
-
-<!-- Add an introduction here -->
-
-Your introductory text goes here.
-
-## Exercise 1
-
-<!-- Add your first exercise here -->
-
-### Description
-
-Write your exercise description here.
-
-### Results
-
-Add your results or observations here.
-
-## Exercise 2
-
-<!-- Add your second exercise here -->
-
-### Description
-
-Write your exercise description here.
-
-### Results
-
-Add your results or observations here.
-
-## Additional reflections
-
-<!-- Add any final thoughts here -->
-
-Write your concluding reflections here.
-
-</main>
+  <!--Process refelction-->
+<div class="wrap">
+<section id="reflection">
+  <h2>Helpful Exercises</h2>
+  <h3></h3>
+  <p></p>
+  <h3></h3>
+  <p></p>
+  <h3></h3>
+  <p></p>
+  <h3></h3>
+  <p></p>
+</section>
+  
 
 <footer>
   <div class="wrap">
