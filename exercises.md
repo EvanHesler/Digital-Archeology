@@ -13,7 +13,7 @@
 * {
   box-sizing: border-box;
 }
-
+/* This was copied across all isntances was established as was discussed in other files. Numerous attempts to create the backgound was tyied and failed as thigns like !important; were not around. Also navigation presented a major issue resulting in the use of a ecxcess aount of headers as it was a very try and fail process of creating different sections to make this work*/
 /* Entire page background */
 html {
   min-height: 100%;
