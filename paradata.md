@@ -16,6 +16,7 @@
 }
 
 /* Entire page background */
+  /* yemplate gottenfrom random site with numerous attmepts to create blac backgounf which frequently failed resulting In Ai requested template to resolve the issue as well as connctect with the roiginal index file*/
 html {
   min-height: 100%;
   background: #f3f5f2 !important;
@@ -140,8 +141,7 @@ footer {
   padding: 1.5rem 0;
   text-align: center;
 }
-
-/* Keep the page background on layout containers */
+  
 header .wrap,
 nav .wrap,
 main,
